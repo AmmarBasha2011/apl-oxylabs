@@ -1,0 +1,20 @@
+{
+  "name": "oxylabs",
+  "package": "oxylabs",
+  "version": "1.0.0",
+  "title": "مكتبة oxylabs — مكتبة oxylabs للغة APL للغة APL",
+  "description": "مكتبة oxylabs للغة APL. كلمات عربية للغة APL تلف حزمة oxylabs.",
+  "entry": "oxylabs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oxylabs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oxylabs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oxylabs"
+}
