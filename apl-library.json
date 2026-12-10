@@ -3,7 +3,7 @@
  "package": "oxylabs",
  "version": "1.0.0",
  "title": "مكتبة oxylabs للغة APL",
- "description": "مكتبة oxylabs للغة APL. كلمات عربية للغة APL تلف حزمة oxylabs.",
+ "description": "جمع بيانات المواقع عبر واجهات Oxylabs بأسماء عربية: الوكلاء والمصادر والتحليل.",
  "entry": "oxylabs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
